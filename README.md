@@ -1,2 +1,30 @@
-hi!this is my project i made from java script, html and a bit of css. Its probably a game in which anime characters battle each other. Its my first project and it may not be impressive but i tried my best to make it. I was learning html and java script side by side by making this project and i havent learned css yet except from a few lines of code. There were many difficulties in making of the project and the biggest one was coding in java script as it was a complete new language for me. I also used python in my project but i didnt know how to connect it with the game..but its better than my java script probably... In the end i wanted to say if you have any suggestions about the code please tell me.. And with this my project is complete.
-i made it from html and most difficult thing was while i was making with javascript ..... the logic as it was my first project and understanding the code and functions were also a bit hard. i didnt used css . bye thanks to read
+# Anime Battle Arena ⚔️
+
+Hey! Welcome to my first coding project!
+
+Anime Battle Arena is a small game where anime characters battle each other. I made it using HTML, CSS and JavaScript.
+
+### About the project
+
+This is my first proper attempt at making a game. I started building it while learning HTML and JavaScript, so it was also a way for me to practise what I was learning.
+
+I faced quite a few problems along the way, especially with JavaScript, since I was still getting used to it. There are probably still bugs and things that could be improved, but I'm happy with what I've managed to build so far.
+
+### Technologies used
+- HTML
+- CSS
+- JavaScript
+
+### What I learned
+- How HTML, CSS and JavaScript work together.
+- How to use JavaScript to add interactions.
+- How to debug code and figure out errors.
+- How challenging (but fun!) it is to build something from scratch.
+
+### What's next?
+
+I still want to fix bugs, improve the gameplay and add more features.
+
+This project is far from perfect, but it's a starting point, and I'm looking forward to making better projects as I learn more.
+
+Thanks for checking it out!
